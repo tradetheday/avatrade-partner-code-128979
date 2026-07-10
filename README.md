@@ -81,6 +81,10 @@ When you search for an AvaTrade partner code, you find numbers like 217092, 1923
 
 Without verification, you gamble. With 128979, you have data.
 
+<p align="center">
+  <img src="images/code-comparison.svg" alt="Comparison of AvaTrade partner codes - 128979 verified vs 217092, 192338, 221319 unverified" width="700" loading="lazy">
+</p>
+
 ---
 
 ## Testing Methodology
@@ -172,6 +176,10 @@ All three deposits credited well within the advertised 24-hour window. No manual
 
 The welcome bonus is trading credit. It shows up in your dashboard as extra margin. You can trade with it and open larger positions. Volume conditions apply before you can withdraw it.
 
+<p align="center">
+  <img src="images/bonus-tier-ladder.svg" alt="AvaTrade bonus tier ladder showing $500 to $5,000 deposits with corresponding bonuses from $100 to $750" width="700" loading="lazy">
+</p>
+
 This is standard for every regulated broker. FCA rules in the UK. ASIC rules in Australia. CySEC rules in Europe. If a broker let you deposit $2,000, collect $400, and immediately withdraw $2,400, the system would collapse. The volume requirement keeps it sustainable. It is not a trick. It is how the math works.
 
 ---
@@ -212,6 +220,10 @@ If you miss it:
 - You have to contact support and wait up to 48 hours for a retrospective link
 
 The fix takes 3 seconds. Click the arrow. Enter 128979.
+
+<p align="center">
+  <img src="images/registration-flow.svg" alt="AvaTrade registration flow showing the 3-step process of filling details, entering partner code 128979, and completing KYC" width="700" loading="lazy">
+</p>
 
 ---
 
